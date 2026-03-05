@@ -1,7 +1,7 @@
-Running: xsim.dir/MIPs_tb_behav/xsimk.exe -simmode gui -wdb MIPs_tb_behav.wdb -simrunnum 0 -socket 50437
+Running: xsim.dir/MIPs_tb_behav/xsimk.exe -simmode gui -wdb MIPs_tb_behav.wdb -simrunnum 0 -socket 49981
 Design successfully loaded
-Design Loading Memory Usage: 10888 KB (Peak: 10888 KB)
+Design Loading Memory Usage: 10864 KB (Peak: 10864 KB)
 Design Loading CPU Usage: 46 ms
 Simulation completed
-Simulation Memory Usage: 14976 KB (Peak: 14976 KB)
-Simulation CPU Usage: 93 ms
+Simulation Memory Usage: 11956 KB (Peak: 11956 KB)
+Simulation CPU Usage: 108 ms
